@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tim-dinamic"
+version = "0.1.0"
+description = "Python translation of TIM_DINAMIC (MATLAB) for dynamic effective medium simulations (P, SV, SH; bi-/tri-/cuatrifásico)."
+authors = [{name="Your Name"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.13",
+  "matplotlib>=3.8",
+  "numba>=0.59",
+]
+
+[project.scripts]
+tim-dinamic = "tim_dinamic.cli:main"
